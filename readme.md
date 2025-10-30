@@ -1,14 +1,12 @@
-/*
-======================================
+
 README: Cifrador XOR Simple en Python
-======================================
 
 Este es un script de Python simple que demuestra el principio del 
 cifrado XOR usando una clave de un solo carácter.
 
----
-Descripción del Código
----
+
+Descripción del Código:
+
 
 El script implementa un cifrado XOR básico, que es un tipo de 
 cifrado simétrico. Utiliza la misma función y la misma clave 
@@ -18,9 +16,9 @@ operación XOR es su propia inversa.
 (Texto_Plano ^ Clave) = Texto_Cifrado
 (Texto_Cifrado ^ Clave) = Texto_Plano
 
----
+
 Componentes
----
+
 
 1. gen_llave()
    - Función: Genera una clave aleatoria.
@@ -39,9 +37,9 @@ Componentes
      - Añade este nuevo carácter al resultado.
    - Retorna: El string cifrado o descifrado.
 
----
+
 Flujo de Ejecución
----
+
 
 1. Se genera UNA llave aleatoria ('0' o '1') y se guarda en la 
    variable 'llave'.
@@ -52,18 +50,7 @@ Flujo de Ejecución
 4. Se imprimen el texto cifrado (que se verá como texto basura si 
    la clave es '1') y el texto descifrado (que volverá a ser "hola").
 
----
-Cómo usar
----
-
-Guarda el código de Python como un archivo (ej: `cifrado.py`) y 
-ejecútalo con Python 3:
-
-$ python cifrado.py
-
----
 Ejemplo de Salida
----
 
 (La salida variará dependiendo de la llave aleatoria '0' o '1')
 
@@ -74,5 +61,6 @@ Descifrado hola
 Si la llave generada es '0':
 Cidrado:  hola
 Descifrado hola
+
 
 */
