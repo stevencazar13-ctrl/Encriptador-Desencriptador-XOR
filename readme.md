@@ -49,18 +49,3 @@ Flujo de Ejecución
    y la MISMA 'llave' para DESCIFRAR el mensaje.
 4. Se imprimen el texto cifrado (que se verá como texto basura si 
    la clave es '1') y el texto descifrado (que volverá a ser "hola").
-
-Ejemplo de Salida
-
-(La salida variará dependiendo de la llave aleatoria '0' o '1')
-
-Si la llave generada es '1':
-Cidrado:  gokb
-Descifrado hola
-
-Si la llave generada es '0':
-Cidrado:  hola
-Descifrado hola
-
-
-*/
